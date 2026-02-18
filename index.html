@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>PDF Ebook Reader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>PDF Ebook Reader</h2>
+
+<label class="upload-btn">
+Upload PDF
+<input type="file" id="pdfFile" hidden>
+</label>
+
+<button onclick="toggleDark()">Dark</button>
+<button onclick="exportEPUB()">EPUB</button>
+
+<canvas id="pdfCanvas"></canvas>
+
+<div class="controls">
+<button onclick="prev()">Previous</button>
+<span id="pageInfo"></span>
+<button onclick="next()">Next</button>
+</div>
+<div class="controls">
+
+<input type="number" id="pageInput" placeholder="Page" style="width:60px">
+
+<button onclick="goPage()">Go</button>
+
+<span id="pageInfo"></span>
+
+</div>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

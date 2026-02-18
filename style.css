@@ -1,0 +1,29 @@
+body{
+font-family:sans-serif;
+text-align:center;
+background:white;
+color:black;
+}
+
+.dark{
+background:#121212;
+color:white;
+}
+
+canvas{
+border:1px solid #ccc;
+margin-top:15px;
+max-width:100%;
+}
+
+.upload-btn{
+background:#4CAF50;
+color:white;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.controls{
+margin-top:10px;
+}
